@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Counter</title>
+</head>
+<body>
+  <script>
+    function createCounter() {
+      let count = 0;
+      return function() {
+        count++;
+        return count;
+      };
+    }
+
+    const counter = createCounter();
+    console.log(counter());
+    console.log(counter());
+    console.log(counter());
+  </script>
+</body>
+</html>

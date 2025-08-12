@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Button Click Handler</title>
+</head>
+<body>
+  <button id="myBtn">Click Me</button>
+
+  <script>
+    function buttonClickHandler() {
+      let count = 0;
+      return function() {
+        count++;
+        console.log(`Button clicked ${count} times`);
+      };
+    }
+
+    const handleClick = buttonClickHandler();
+    document.getElementById("myBtn").addEventListener("click", handleClick);
+  </script>
+</body>
+</html>

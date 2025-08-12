@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Mixing Named and Default Exports</title>
+</head>
+<body>
+  <script type="module">
+    import add, { multiply, divide } from './mathMix.js';
+
+    console.log("Add:", add(2, 3));
+    console.log("Multiply:", multiply(4, 5));
+    console.log("Divide:", divide(10, 2));
+  </script>
+</body>
+</html>

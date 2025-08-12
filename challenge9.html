@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Call Counter</title>
+</head>
+<body>
+  <script>
+    function callCounter() {
+      let count = 0;
+      return function() {
+        count++;
+        console.log(`Function called ${count} times`);
+      };
+    }
+
+    const counter = callCounter();
+    counter();
+    counter();
+    counter();
+  </script>
+</body>
+</html>

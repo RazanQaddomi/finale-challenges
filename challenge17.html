@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shapes Module</title>
+</head>
+<body>
+  <script type="module">
+    import { Circle, Square } from './shapes.js';
+    const circle = new Circle(4);
+    const square = new Square(5);
+    console.log(`Circle area: ${circle.area()}`);
+    console.log(`Square area: ${square.area()}`);
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Split Code into Modules</title>
+</head>
+<body>
+  <script type="module">
+    import { add, multiply } from './mathOperations.js';
+    import { toUpper, concat } from './stringOperations.js';
+
+    console.log(add(2, 3));
+    console.log(multiply(4, 5));
+    console.log(toUpper("hello"));
+    console.log(concat("Hi ", "there"));
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Delayed Greeting</title>
+</head>
+<body>
+  <script>
+    function delayedGreeting(message, delay) {
+      return function() {
+        setTimeout(() => {
+          console.log(message);
+        }, delay);
+      };
+    }
+
+    const greet = delayedGreeting("Hello after 2 seconds!", 2000);
+    greet();
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>User Input Module</title>
+</head>
+<body>
+  <input type="text" id="username" placeholder="Enter your name">
+  <button id="submit">Submit</button>
+
+  <script type="module">
+    import { getInputValue } from './input.js';
+
+    document.getElementById("submit").addEventListener("click", () => {
+      const name = getInputValue("#username");
+      console.log(`User Input: ${name}`);
+    });
+  </script>
+</body>
+</html>

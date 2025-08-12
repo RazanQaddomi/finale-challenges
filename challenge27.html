@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Configuration Module</title>
+</head>
+<body>
+  <script type="module">
+    import { settings } from './config.js';
+
+    console.log(`API URL: ${settings.url}`);
+    console.log(`Timeout: ${settings.timeout}ms`);
+    console.log(`Retry Count: ${settings.retryCount}`);
+  </script>
+</body>
+</html>

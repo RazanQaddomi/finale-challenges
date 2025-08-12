@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Named Imports with Aliases</title>
+</head>
+<body>
+  <script type="module">
+    import { add as sum, subtract as difference } from './mathOps.js';
+
+    console.log("Sum:", sum(10, 5));
+    console.log("Difference:", difference(10, 5));
+  </script>
+</body>
+</html>

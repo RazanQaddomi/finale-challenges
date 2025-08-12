@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Store Values</title>
+</head>
+<body>
+  <script>
+    function createValueStore() {
+      let values = [];
+
+      return function(newValue) {
+        if (newValue !== undefined) {
+          values.push(newValue);
+        }
+        return values;
+      };
+    }
+
+    const store = createValueStore();
+    console.log(store("A")); 
+    console.log(store("B")); 
+    console.log(store()); 
+  </script>
+</body>
+</html>

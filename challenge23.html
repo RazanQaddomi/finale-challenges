@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Re-exporting Modules</title>
+</head>
+<body>
+  <script type="module">
+    import { circleArea, squareArea } from './shapes.js';
+    console.log(circleArea(3));
+    console.log(squareArea(4));
+  </script>
+</body>
+</html>

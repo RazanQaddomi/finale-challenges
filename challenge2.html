@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Private Variable</title>
+</head>
+<body>
+  <script>
+    function createSecret(initialValue) {
+      let secret = initialValue;
+
+      return {
+        getSecret: () => secret,
+        setSecret: (newValue) => secret = newValue
+      };
+    }
+
+    const mySecret = createSecret("hidden");
+    console.log(mySecret.getSecret()); 
+    mySecret.setSecret("newSecret");
+    console.log(mySecret.getSecret()); 
+  </script>
+</body>
+</html>

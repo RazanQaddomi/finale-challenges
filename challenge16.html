@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Import Example</title>
+</head>
+<body>
+  <button id="loadModule">Load Helper Module</button>
+
+  <script>
+    document.getElementById("loadModule").addEventListener("click", async () => {
+      const module = await import('./helper.js');
+      module.showMessage();
+    });
+  </script>
+</body>
+</html>

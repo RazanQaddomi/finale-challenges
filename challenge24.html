@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Lazy Loading</title>
+</head>
+<body>
+  <button id="load">Load Module</button>
+
+  <script>
+    document.getElementById("load").addEventListener("click", async () => {
+      const module = await import('./lazyModule.js');
+      module.showMessage();
+    });
+  </script>
+</body>
+</html>

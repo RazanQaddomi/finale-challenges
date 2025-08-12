@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Async Function in Module</title>
+</head>
+<body>
+  <script type="module">
+    import { fetchData } from './apiModule.js';
+
+    fetchData()
+      .then(data => console.log("Fetched Users:", data))
+      .catch(err => console.error("Error:", err));
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Closure Create Person</title>
+</head>
+<body>
+  <script>
+    function createPerson(name, age) {
+      return {
+        getName: () => name,
+        getAge: () => age,
+        setName: (newName) => { name = newName; },
+        setAge: (newAge) => { age = newAge; }
+      };
+    }
+
+    const person = createPerson("Razan", 21);
+    console.log(person.getName()); 
+    console.log(person.getAge()); 
+    person.setName("Aws");
+    person.setAge(25);
+    console.log(person.getName()); 
+    console.log(person.getAge()); 
+  </script>
+</body>
+</html>
